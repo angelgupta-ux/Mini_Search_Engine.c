@@ -1,0 +1,4 @@
+doc1.txt → 1 matches
+doc2.txt → 2 matches
+
+Most relevant: doc2.txt
